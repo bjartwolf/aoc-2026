@@ -1,0 +1,14 @@
+USE [AoC]
+GO
+
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Day1](
+	[KontainerId] [numeric](18, 0) NOT NULL
+) ON [PRIMARY]
+GO
+
