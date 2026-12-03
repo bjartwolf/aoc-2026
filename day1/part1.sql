@@ -1,0 +1,4 @@
+SELECT TOP 3 KontainerId
+  FROM [AoC].[dbo].[Day1]
+    GROUP BY KontainerId
+    ORDER BY COUNT(KontainerId) DESC;
