@@ -10,3 +10,5 @@ like in the images, look at the port mapping, not a standard 1433 but 14333 to a
 collissions with other SQL servers.
 
 ![login](login.bmp)
+
+`docker compose logs db-shell`.
