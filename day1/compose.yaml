@@ -33,6 +33,7 @@ services:
       - ./createTable.sql:/createTable.sql:ro
       - ./importData.sql:/importData.sql:ro
       - ./part1.sql:/part1.sql:ro
+      - ./part2.sql:/part2.sql:ro
     # -e: stop on failure; -c: execute the command below.
     entrypoint: ["/bin/sh", "-ec"]
     command:
@@ -40,7 +41,8 @@ services:
         /opt/mssql-tools18/bin/sqlcmd -S db -U sa -C -b -Q "IF DB_ID(N'AoC') IS NULL CREATE DATABASE [AoC];" && \
         /opt/mssql-tools18/bin/sqlcmd -S db -U sa -C -b -i /createTable.sql && \
         /opt/mssql-tools18/bin/sqlcmd -S db -U sa -C -b -i /importData.sql && \
-        /opt/mssql-tools18/bin/sqlcmd -S db -U sa -C -b -i /part1.sql
+        /opt/mssql-tools18/bin/sqlcmd -S db -U sa -C -b -i /part1.sql && \
+        /opt/mssql-tools18/bin/sqlcmd -S db -U sa -C -b -i /part2.sql
 #        tail -f /dev/null
 
 volumes:
