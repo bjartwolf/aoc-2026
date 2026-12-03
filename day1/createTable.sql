@@ -7,8 +7,12 @@ GO
 SET QUOTED_IDENTIFIER ON
 GO
 
+DROP TABLE [dbo].[Day1]
+GO
+
 CREATE TABLE [dbo].[Day1](
 	[KontainerId] [numeric](18, 0) NOT NULL
 ) ON [PRIMARY]
 GO
 
+stil
